@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gexiro/dach-pulse-mcp",
+  "title": "Gexiro DACH Pulse & Alexa Voice Suite MCP",
+  "description": "Keyless DACH & home MCP (18 tools): DB rail, EPEX power, NINA/DWD alerts, fuel, airfryer & FX.",
+  "version": "2.1.1",
+  "websiteUrl": "https://gexiro.com/en/products/alexa-voice-suite",
+  "icons": [
+    {
+      "src": "https://gexiro.com/alexa-suite/strompilot_512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gexiro.com/api/alexa/v1/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gexiro-global/dach-pulse-mcp",
+    "source": "github"
+  }
+}

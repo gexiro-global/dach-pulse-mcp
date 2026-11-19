@@ -1,0 +1,35 @@
+{
+  "name": "@gexiro/dach-pulse-mcp",
+  "version": "2.1.1",
+  "description": "Keyless DACH & Smart Home MCP Server (18 tools): DB IRIS rail, EPEX power, NINA/DWD alerts, fuel, heating oil, airfryer & ECB FX.",
+  "type": "module",
+  "mcpName": "com.gexiro/dach-pulse-mcp",
+  "bin": {
+    "dach-pulse-mcp": "./bin/dach-pulse-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/dach-pulse-mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "deutsche-bahn",
+    "epex-spot",
+    "dach",
+    "germany",
+    "nina-alerts",
+    "dwd-weather",
+    "tankerkoenig",
+    "open-data"
+  ],
+  "homepage": "https://gexiro.com/en/products/alexa-voice-suite",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gexiro-global/dach-pulse-mcp.git"
+  },
+  "author": "Gexiro Global Enterprises Ltd <engineering@gexiro.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
