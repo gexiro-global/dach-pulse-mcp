@@ -1,8 +1,13 @@
 # Gexiro DACH Pulse & Alexa Voice Suite MCP
 
-Keyless **Model Context Protocol (MCP)** server by **Gexiro Global Enterprises Ltd** providing **18 live German / DACH open-data and home utility tools** over Streamable HTTP and zero-dependency STDIO.
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.gexiro%2Fdach--pulse--mcp-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=gexiro)
+[![Glama MCP](https://img.shields.io/badge/Glama-Indexed-emerald)](https://glama.ai/mcp/servers?query=gexiro)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+Keyless **Model Context Protocol (MCP)** server by **Gexiro Global Enterprises Ltd** providing **18 live German / DACH open-data and home utility tools** over Streamable HTTP (Cloudflare Edge, zero-origin latency) and zero-dependency STDIO.
 
 - **Official MCP Registry:** `com.gexiro/dach-pulse-mcp` (v2.1.1)
+- **Glama Directory:** https://glama.ai/mcp/servers?query=gexiro
 - **Streamable HTTP Endpoint:** `https://gexiro.com/api/alexa/v1/mcp`
 - **SEP-1649 Server Card:** `https://gexiro.com/.well-known/mcp/server-card.json`
 - **Documentation & Live Web Calculators:** https://gexiro.com/en/products/alexa-voice-suite
@@ -10,7 +15,13 @@ Keyless **Model Context Protocol (MCP)** server by **Gexiro Global Enterprises L
 
 ## Quick Connect
 
-### Option A: Remote Streamable HTTP (Claude, Cursor, VS Code, Windsurf)
+### Option A: Claude Code CLI (1 command)
+
+```bash
+claude mcp add --transport http gexiro-dach-pulse https://gexiro.com/api/alexa/v1/mcp
+```
+
+### Option B: Remote Streamable HTTP (Cursor, VS Code, Windsurf, ChatGPT)
 
 ```json
 {
@@ -23,7 +34,7 @@ Keyless **Model Context Protocol (MCP)** server by **Gexiro Global Enterprises L
 }
 ```
 
-### Option B: Local STDIO Bridge (Zero npm dependencies, Node.js >= 18)
+### Option C: Local STDIO Bridge (Claude Desktop / CLI — Zero npm dependencies, Node.js >= 18)
 
 ```json
 {
@@ -58,6 +69,14 @@ Keyless **Model Context Protocol (MCP)** server by **Gexiro Global Enterprises L
 | `get_german_license_plate_info` | Decode 700+ German vehicle license plate prefixes (Kfz-Kennzeichen & Altkennzeichen like CLZ, WAN, M, B) and telephone area codes (Vorwahlen). | [Web UI](https://gexiro.com/en/products/alexa-voice-suite/kennzeichenpilot) |
 | `get_waste_collection_schedule` | Get upcoming municipal 4-stream household waste collection dates (Restmüll, Biomüll, Altpapier, Gelber Sack / Wertstoff). | [Web UI](https://gexiro.com/en/products/alexa-voice-suite/muellpilot) |
 | `get_daily_flash_briefing` | Generate the full Gexiro Daily Germany & Smart Home Briefing (EPEX electricity spot price, cheapest appliance window, Rhine river gauge, and ISO week). | [Web UI](https://gexiro.com/en/products/alexa-voice-suite) |
+
+## Companion Amazon Alexa Skills (18/18 Live)
+
+Every MCP tool powers a voice-first Amazon Alexa Skill by Gexiro Global Enterprises Ltd:
+
+- **Voice Suite Hub (DE):** https://gexiro.com/de/products/alexa-voice-suite
+- **Voice Suite Hub (EN):** https://gexiro.com/en/products/alexa-voice-suite
+- **Top Skills on Amazon.de:** [BahnPilot DE](https://www.amazon.de/dp/B0HPB7KSWD) · [AirfryerPilot DE](https://www.amazon.de/dp/B0HQ48J68H) · [WarnPilot DE](https://www.amazon.de/dp/B0HNWS29H6) · [StromPilot DE](https://www.amazon.de/dp/B0HP1CVJBQ) · [MüllPilot DE](https://www.amazon.de/dp/B0HMWTZTMT)
 
 ## Local Development & Verification
 
