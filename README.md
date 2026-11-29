@@ -1,13 +1,14 @@
 # Gexiro DACH Pulse & Alexa Voice Suite MCP
 
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.gexiro%2Fdach--pulse--mcp-blue)](https://registry.modelcontextprotocol.io/v0.1/servers?search=gexiro)
-[![Glama MCP](https://img.shields.io/badge/Glama-Indexed-emerald)](https://glama.ai/mcp/servers?query=gexiro)
+[![gexiro-global/dach-pulse-mcp MCP server](https://glama.ai/mcp/servers/gexiro-global/dach-pulse-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gexiro-global/dach-pulse-mcp)
+[![Gexiro DACH Pulse MCP connector](https://glama.ai/mcp/connectors/com.gexiro/dach-pulse-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.gexiro/dach-pulse-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
 Keyless **Model Context Protocol (MCP)** server by **Gexiro Global Enterprises Ltd** providing **18 live German / DACH open-data and home utility tools** over Streamable HTTP (Cloudflare Edge, zero-origin latency) and zero-dependency STDIO.
 
 - **Official MCP Registry:** `com.gexiro/dach-pulse-mcp` (v2.1.1)
-- **Glama Directory:** https://glama.ai/mcp/servers?query=gexiro
+- **Glama Server & Connector:** [Glama Server](https://glama.ai/mcp/servers/gexiro-global/dach-pulse-mcp) | [Glama Remote Connector](https://glama.ai/mcp/connectors/com.gexiro/dach-pulse-mcp)
 - **Streamable HTTP Endpoint:** `https://gexiro.com/api/alexa/v1/mcp`
 - **SEP-1649 Server Card:** `https://gexiro.com/.well-known/mcp/server-card.json`
 - **Documentation & Live Web Calculators:** https://gexiro.com/en/products/alexa-voice-suite
