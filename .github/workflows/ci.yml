@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Syntax and metadata checks
+        run: |
+          node --check bin/dach-pulse-mcp.mjs
+          node -e "const fs = require('node:fs'); const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8')); if (!pkg.version || !pkg.bin) process.exit(1); console.log(pkg.name, pkg.version);"
+          test "$(node bin/dach-pulse-mcp.mjs --version)" = "2.1.1"
+          node bin/dach-pulse-mcp.mjs --help >/dev/null
