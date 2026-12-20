@@ -77,7 +77,12 @@ Every MCP tool powers a voice-first Amazon Alexa Skill by Gexiro Global Enterpri
 
 - **Voice Suite Hub (DE):** https://gexiro.com/de/products/alexa-voice-suite
 - **Voice Suite Hub (EN):** https://gexiro.com/en/products/alexa-voice-suite
-- **Top Skills on Amazon.de:** [BahnPilot DE](https://www.amazon.de/dp/B0HPB7KSWD) · [AirfryerPilot DE](https://www.amazon.de/dp/B0HQ48J68H) · [WarnPilot DE](https://www.amazon.de/dp/B0HNWS29H6) · [StromPilot DE](https://www.amazon.de/dp/B0HP1CVJBQ) · [MüllPilot DE](https://www.amazon.de/dp/B0HMWTZTMT)
+- **Top Skills on Amazon.de:** [BahnPilot DE](https://www.amazon.de/dp/B0HPB7KSWD) · [AirfryerPilot DE](https://www.amazon.de/dp/B0HQ48J68H) · [WarnPilot DE](https://www.amazon.de/dp/B0HNWS29H6) · [StromPilot DE](https://www.amazon.de/dp/B0HP1CVJBQ) · [MüllPilot DE](https://www.amazon.de/dp/B0HMWTZTMT) · [Web Hook Pilot Pro](https://www.amazon.de/dp/B0HQCBXHJ3)
+- **Web Hook Pilot Pro Setup (Home Assistant / n8n):** https://gexiro.com/en/products/alexa-voice-suite/echotrigger
+
+## Higher Rate Limits & Custom Webhooks
+
+`https://gexiro.com/api/alexa/v1/mcp` is free and keyless for standard personal and developer usage. Teams needing dedicated rate limits, push alert webhooks, or custom DACH data integrations can reach out via https://gexiro.com/#contact.
 
 ## Local Development & Verification
 
